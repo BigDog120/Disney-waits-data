@@ -1,29 +1,11 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "sample_count": 1,
-  "last_updated": "2026-12-15T16:36:38Z",
+  "last_updated": "2026-12-16T18:48:17Z",
   "rides": {
-    "137": {
-      "id": 137,
-      "name": "Pirates of the Caribbean",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        10
-      ]
-    },
     "355": {
       "id": 355,
       "name": "Swiss Family Treehouse",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        5
-      ]
-    },
-    "141": {
-      "id": 141,
-      "name": "The Magic Carpets of Aladdin",
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
@@ -45,7 +27,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        20
       ]
     },
     "132": {
@@ -54,7 +36,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        25
       ]
     },
     "128": {
@@ -63,7 +45,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        15
       ]
     },
     "135": {
@@ -72,7 +54,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        25
       ]
     },
     "147": {
@@ -81,7 +63,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        35
       ]
     },
     "6699": {
@@ -90,7 +72,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        30
+        35
       ]
     },
     "144": {
@@ -99,7 +81,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        25
       ]
     },
     "145": {
@@ -108,7 +90,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        30
       ]
     },
     "6700": {
@@ -117,7 +99,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15
+        30
       ]
     },
     "171": {
@@ -135,7 +117,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        25
+        50
       ]
     },
     "161": {
@@ -144,7 +126,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        20
       ]
     },
     "129": {
@@ -153,7 +135,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        45
+        55
       ]
     },
     "126": {
@@ -162,16 +144,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
-      ]
-    },
-    "142": {
-      "id": 142,
-      "name": "The Many Adventures of Winnie the Pooh",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        15
+        25
       ]
     },
     "127": {
@@ -180,7 +153,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        40
       ]
     },
     "1181": {
@@ -198,7 +171,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        45
       ]
     },
     "1214": {
@@ -216,7 +189,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        15
       ]
     },
     "140": {
@@ -225,7 +198,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        20
+        30
       ]
     },
     "356": {
@@ -243,7 +216,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        15
       ]
     },
     "1189": {
@@ -261,7 +234,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        40
       ]
     },
     "131": {
@@ -270,7 +243,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15
+        60
       ]
     },
     "125": {
@@ -288,7 +261,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        55
       ]
     },
     "143": {
@@ -297,7 +270,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        15
       ]
     },
     "1190": {
@@ -306,7 +279,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5
+        10
       ]
     },
     "11527": {
@@ -315,7 +288,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        35
+        75
       ]
     },
     "155": {
@@ -333,7 +306,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        15
+        10
       ]
     },
     "159": {
@@ -342,7 +315,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        20
+        15
       ]
     },
     "10093": {
@@ -351,7 +324,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        55
+        75
       ]
     },
     "158": {
@@ -363,13 +336,22 @@
         15
       ]
     },
+    "160": {
+      "id": 160,
+      "name": "Test Track",
+      "park_name": "EPCOT",
+      "park_emoji": "🌍",
+      "wait_times": [
+        70
+      ]
+    },
     "16467": {
       "id": 16467,
       "name": "Soarin' Across America",
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        30
+        35
       ]
     },
     "153": {
@@ -378,7 +360,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        15
+        5
       ]
     },
     "152": {
@@ -396,7 +378,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        40
+        45
       ]
     },
     "466": {
@@ -423,7 +405,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        35
+        40
       ]
     },
     "6704": {
@@ -432,7 +414,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        15
+        30
       ]
     },
     "6703": {
@@ -441,7 +423,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        5
+        25
       ]
     },
     "120": {
@@ -468,7 +450,16 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        45
+        40
+      ]
+    },
+    "12425": {
+      "id": 12425,
+      "name": "Meet Edna Mode at the Edna Mode Experience",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        15
       ]
     },
     "117": {
@@ -477,7 +468,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        35
+        40
       ]
     },
     "6368": {
@@ -486,7 +477,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        15
+        25
       ]
     },
     "6369": {
@@ -495,7 +486,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        45
+        65
       ]
     },
     "16342": {
@@ -513,7 +504,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        45
+        30
       ]
     },
     "5477": {
@@ -522,7 +513,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        10
+        25
       ]
     },
     "5476": {
@@ -534,13 +525,22 @@
         55
       ]
     },
+    "651": {
+      "id": 651,
+      "name": "Gorilla Falls Exploration Trail",
+      "park_name": "Animal Kingdom",
+      "park_emoji": "🦁",
+      "wait_times": [
+        5
+      ]
+    },
     "113": {
       "id": 113,
       "name": "Kilimanjaro Safaris",
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        5
+        25
       ]
     },
     "655": {
@@ -558,7 +558,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        5
+        40
       ]
     },
     "112": {
@@ -576,7 +576,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        5
+        30
       ]
     },
     "116": {
@@ -585,7 +585,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        5
+        20
       ]
     },
     "14943": {
@@ -603,7 +603,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        25
+        40
       ]
     },
     "4438": {
@@ -612,7 +612,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        25
+        40
       ]
     }
   }
