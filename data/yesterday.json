@@ -1,112 +1,8 @@
 {
-  "date": "2026-12-20",
-  "sample_count": 4,
-  "last_updated": "2026-12-20T23:18:20Z",
+  "date": "2026-12-21",
+  "sample_count": 2,
+  "last_updated": "2026-12-21T22:28:06Z",
   "rides": {
-    "120": {
-      "id": 120,
-      "name": "Star Tours – The Adventures Continue",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        5,
-        10,
-        5,
-        5
-      ]
-    },
-    "6361": {
-      "id": 6361,
-      "name": "Mickey & Minnie's Runaway Railway",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        15,
-        65,
-        50,
-        50
-      ]
-    },
-    "117": {
-      "id": 117,
-      "name": "Toy Story Mania!",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        20,
-        50
-      ]
-    },
-    "6368": {
-      "id": 6368,
-      "name": "Millennium Falcon: Smugglers Run",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        10,
-        65,
-        65,
-        45
-      ]
-    },
-    "6369": {
-      "id": 6369,
-      "name": "Star Wars: Rise of the Resistance",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        15,
-        85,
-        70,
-        70
-      ]
-    },
-    "16342": {
-      "id": 16342,
-      "name": "Rock ’n’ Roller Coaster Starring The Muppets",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        30,
-        80,
-        85,
-        90
-      ]
-    },
-    "123": {
-      "id": 123,
-      "name": "The Twilight Zone™ Tower of Terror",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        13,
-        90,
-        65,
-        75
-      ]
-    },
-    "5477": {
-      "id": 5477,
-      "name": "Alien Swirling Saucers",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        5,
-        75,
-        40,
-        60
-      ]
-    },
-    "5476": {
-      "id": 5476,
-      "name": "Slinky Dog Dash",
-      "park_name": "Hollywood Studios",
-      "park_emoji": "🎬",
-      "wait_times": [
-        30,
-        130
-      ]
-    },
     "137": {
       "id": 137,
       "name": "Pirates of the Caribbean",
@@ -114,7 +10,17 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        20
+        45
+      ]
+    },
+    "355": {
+      "id": 355,
+      "name": "Swiss Family Treehouse",
+      "park_name": "Magic Kingdom",
+      "park_emoji": "🏰",
+      "wait_times": [
+        5,
+        5
       ]
     },
     "141": {
@@ -124,7 +30,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         5,
-        5
+        30
       ]
     },
     "334": {
@@ -143,8 +49,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5,
-        20
+        10,
+        50
       ]
     },
     "132": {
@@ -154,17 +60,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        5
-      ]
-    },
-    "128": {
-      "id": 128,
-      "name": "Enchanted Tales with Belle",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        20,
-        10
+        50
       ]
     },
     "135": {
@@ -174,17 +70,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         10,
-        10
-      ]
-    },
-    "147": {
-      "id": 147,
-      "name": "Meet Ariel at Her Grotto",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        20,
-        20
+        35
       ]
     },
     "6699": {
@@ -193,28 +79,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15,
-        30
-      ]
-    },
-    "144": {
-      "id": 144,
-      "name": "Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        20,
-        15
-      ]
-    },
-    "145": {
-      "id": 145,
-      "name": "Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        20,
-        10
+        40,
+        70
       ]
     },
     "6700": {
@@ -223,8 +89,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15,
-        20
+        20,
+        45
       ]
     },
     "171": {
@@ -233,8 +99,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15,
-        10
+        10,
+        30
       ]
     },
     "136": {
@@ -244,7 +110,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         40,
-        40
+        80
       ]
     },
     "161": {
@@ -253,8 +119,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        5,
-        5
+        10,
+        35
       ]
     },
     "129": {
@@ -263,8 +129,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        45,
-        75
+        80,
+        95
       ]
     },
     "126": {
@@ -273,8 +139,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15,
-        15
+        20,
+        60
       ]
     },
     "142": {
@@ -283,8 +149,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10,
-        20
+        30,
+        60
       ]
     },
     "127": {
@@ -293,8 +159,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10,
-        5
+        5,
+        55
       ]
     },
     "1181": {
@@ -304,7 +170,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        15
+        20
       ]
     },
     "130": {
@@ -313,7 +179,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        30
+        25
       ]
     },
     "1214": {
@@ -332,8 +198,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10,
-        20
+        5,
+        65
       ]
     },
     "140": {
@@ -342,18 +208,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        20,
-        30
-      ]
-    },
-    "356": {
-      "id": 356,
-      "name": "The Hall of Presidents",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        15,
-        15
+        25,
+        55
       ]
     },
     "146": {
@@ -362,8 +218,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15,
-        15
+        25,
+        50
       ]
     },
     "1189": {
@@ -373,7 +229,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        15
+        20
       ]
     },
     "248": {
@@ -382,8 +238,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        15,
-        5
+        25,
+        45
       ]
     },
     "131": {
@@ -392,8 +248,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        30,
-        50
+        25,
+        70
       ]
     },
     "125": {
@@ -403,17 +259,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         10,
-        10
-      ]
-    },
-    "138": {
-      "id": 138,
-      "name": "Space Mountain",
-      "park_name": "Magic Kingdom",
-      "park_emoji": "🏰",
-      "wait_times": [
-        30,
-        45
+        20
       ]
     },
     "143": {
@@ -422,8 +268,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10,
-        15
+        20,
+        40
       ]
     },
     "1190": {
@@ -433,7 +279,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         5,
-        5
+        20
       ]
     },
     "11527": {
@@ -442,8 +288,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        50,
-        70
+        110,
+        170
       ]
     },
     "155": {
@@ -452,9 +298,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        25,
-        10,
-        5
+        5,
+        10
       ]
     },
     "13627": {
@@ -463,9 +308,18 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
+        20,
+        15
+      ]
+    },
+    "159": {
+      "id": 159,
+      "name": "Spaceship Earth",
+      "park_name": "EPCOT",
+      "park_emoji": "🌍",
+      "wait_times": [
         25,
-        15,
-        20
+        30
       ]
     },
     "10093": {
@@ -474,9 +328,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        135,
-        90,
-        90
+        95,
+        145
       ]
     },
     "158": {
@@ -485,7 +338,6 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        45,
         20,
         15
       ]
@@ -496,9 +348,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        75,
-        55,
-        90
+        80
       ]
     },
     "16467": {
@@ -507,9 +357,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        25,
         40,
-        35
+        50
       ]
     },
     "153": {
@@ -518,9 +367,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        25,
         5,
-        5
+        20
       ]
     },
     "152": {
@@ -529,7 +377,6 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        15,
         15,
         15
       ]
@@ -541,7 +388,6 @@
       "park_emoji": "🌍",
       "wait_times": [
         15,
-        15,
         15
       ]
     },
@@ -551,9 +397,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        50,
-        70,
-        65
+        60,
+        95
       ]
     },
     "466": {
@@ -563,7 +408,6 @@
       "park_emoji": "🌍",
       "wait_times": [
         5,
-        15,
         5
       ]
     },
@@ -573,8 +417,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        30,
-        25
+        60,
+        30
       ]
     },
     "8956": {
@@ -583,9 +427,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        60,
-        80,
-        60
+        55
       ]
     },
     "6704": {
@@ -594,9 +436,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        35,
-        35,
-        45
+        15,
+        35
       ]
     },
     "6703": {
@@ -605,8 +446,18 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        20,
-        30
+        25,
+        20
+      ]
+    },
+    "120": {
+      "id": 120,
+      "name": "Star Tours – The Adventures Continue",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        15,
+        5
       ]
     },
     "7333": {
@@ -615,9 +466,87 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        10,
-        10,
         10
+      ]
+    },
+    "6361": {
+      "id": 6361,
+      "name": "Mickey & Minnie's Runaway Railway",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        45,
+        45
+      ]
+    },
+    "117": {
+      "id": 117,
+      "name": "Toy Story Mania!",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        65,
+        45
+      ]
+    },
+    "6368": {
+      "id": 6368,
+      "name": "Millennium Falcon: Smugglers Run",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        45,
+        25
+      ]
+    },
+    "6369": {
+      "id": 6369,
+      "name": "Star Wars: Rise of the Resistance",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        55,
+        45
+      ]
+    },
+    "16342": {
+      "id": 16342,
+      "name": "Rock ’n’ Roller Coaster Starring The Muppets",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        45,
+        65
+      ]
+    },
+    "123": {
+      "id": 123,
+      "name": "The Twilight Zone™ Tower of Terror",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        35,
+        45
+      ]
+    },
+    "5477": {
+      "id": 5477,
+      "name": "Alien Swirling Saucers",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        45,
+        25
+      ]
+    },
+    "5476": {
+      "id": 5476,
+      "name": "Slinky Dog Dash",
+      "park_name": "Hollywood Studios",
+      "park_emoji": "🎬",
+      "wait_times": [
+        70,
+        65
       ]
     },
     "651": {
@@ -626,7 +555,6 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        5,
         5
       ]
     },
@@ -636,8 +564,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        60,
-        40
+        45
       ]
     },
     "655": {
@@ -646,8 +573,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        5,
-        15
+        5
       ]
     },
     "110": {
@@ -656,9 +582,8 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        45,
-        25,
-        20
+        35,
+        35
       ]
     },
     "112": {
@@ -677,8 +602,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        15,
-        15
+        10
       ]
     },
     "116": {
@@ -687,8 +611,8 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        15,
-        20
+        40,
+        55
       ]
     },
     "14943": {
@@ -698,8 +622,7 @@
       "park_emoji": "🦁",
       "wait_times": [
         10,
-        10,
-        10
+        15
       ]
     },
     "4439": {
@@ -709,8 +632,7 @@
       "park_emoji": "🦁",
       "wait_times": [
         65,
-        35,
-        50
+        45
       ]
     },
     "4438": {
@@ -719,19 +641,53 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        45,
-        30,
-        65
+        35,
+        45
       ]
     },
-    "159": {
-      "id": 159,
-      "name": "Spaceship Earth",
-      "park_name": "EPCOT",
-      "park_emoji": "🌍",
+    "128": {
+      "id": 128,
+      "name": "Enchanted Tales with Belle",
+      "park_name": "Magic Kingdom",
+      "park_emoji": "🏰",
       "wait_times": [
-        35,
         30
+      ]
+    },
+    "147": {
+      "id": 147,
+      "name": "Meet Ariel at Her Grotto",
+      "park_name": "Magic Kingdom",
+      "park_emoji": "🏰",
+      "wait_times": [
+        45
+      ]
+    },
+    "144": {
+      "id": 144,
+      "name": "Meet Daring Disney Pals as Circus Stars at Pete's Silly Sideshow",
+      "park_name": "Magic Kingdom",
+      "park_emoji": "🏰",
+      "wait_times": [
+        50
+      ]
+    },
+    "145": {
+      "id": 145,
+      "name": "Meet Dashing Disney Pals as Circus Stars at Pete's Silly Sideshow",
+      "park_name": "Magic Kingdom",
+      "park_emoji": "🏰",
+      "wait_times": [
+        70
+      ]
+    },
+    "356": {
+      "id": 356,
+      "name": "The Hall of Presidents",
+      "park_name": "Magic Kingdom",
+      "park_emoji": "🏰",
+      "wait_times": [
+        15
       ]
     }
   }
