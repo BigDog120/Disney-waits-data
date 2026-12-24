@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "sample_count": 2,
-  "last_updated": "2026-12-24T15:35:35Z",
+  "sample_count": 3,
+  "last_updated": "2026-12-24T21:12:34Z",
   "rides": {
     "137": {
       "id": 137,
@@ -10,7 +10,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         5,
-        10
+        10,
+        5
       ]
     },
     "355": {
@@ -29,7 +30,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         5,
-        10
+        10,
+        5
       ]
     },
     "334": {
@@ -49,7 +51,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         10,
-        10
+        10,
+        15
       ]
     },
     "132": {
@@ -59,6 +62,7 @@
       "park_emoji": "🏰",
       "wait_times": [
         10,
+        5,
         5
       ]
     },
@@ -68,7 +72,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        10,
+        15
       ]
     },
     "135": {
@@ -78,7 +83,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        10
+        10,
+        5
       ]
     },
     "6699": {
@@ -88,7 +94,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         20,
-        35
+        35,
+        70
       ]
     },
     "6700": {
@@ -98,7 +105,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        10
+        10,
+        15
       ]
     },
     "171": {
@@ -108,7 +116,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        10
+        10,
+        15
       ]
     },
     "136": {
@@ -118,7 +127,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         45,
-        40
+        40,
+        55
       ]
     },
     "161": {
@@ -127,6 +137,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
+        5,
         5,
         5
       ]
@@ -148,7 +159,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         20,
-        5
+        5,
+        25
       ]
     },
     "142": {
@@ -158,7 +170,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         35,
-        25
+        25,
+        45
       ]
     },
     "127": {
@@ -168,7 +181,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         5,
-        5
+        5,
+        25
       ]
     },
     "1214": {
@@ -177,6 +191,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
+        10,
         10,
         10
       ]
@@ -188,7 +203,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         25,
-        10
+        10,
+        40
       ]
     },
     "140": {
@@ -198,7 +214,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         20,
-        15
+        15,
+        25
       ]
     },
     "356": {
@@ -207,6 +224,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
+        15,
         15,
         15
       ]
@@ -218,7 +236,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         25,
-        35
+        35,
+        15
       ]
     },
     "248": {
@@ -228,7 +247,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         25,
-        40
+        40,
+        20
       ]
     },
     "131": {
@@ -238,7 +258,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         70,
-        30
+        30,
+        40
       ]
     },
     "125": {
@@ -247,6 +268,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
+        10,
         10,
         10
       ]
@@ -257,7 +279,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        50
+        50,
+        45
       ]
     },
     "143": {
@@ -267,7 +290,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         5,
-        15
+        15,
+        5
       ]
     },
     "1190": {
@@ -277,7 +301,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         15,
-        5
+        5,
+        15
       ]
     },
     "11527": {
@@ -287,7 +312,8 @@
       "park_emoji": "🏰",
       "wait_times": [
         105,
-        70
+        70,
+        50
       ]
     },
     "155": {
@@ -296,6 +322,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
+        5,
         5,
         5
       ]
@@ -307,6 +334,7 @@
       "park_emoji": "🌍",
       "wait_times": [
         25,
+        10,
         10
       ]
     },
@@ -317,7 +345,8 @@
       "park_emoji": "🌍",
       "wait_times": [
         5,
-        20
+        20,
+        5
       ]
     },
     "10093": {
@@ -327,7 +356,8 @@
       "park_emoji": "🌍",
       "wait_times": [
         65,
-        55
+        55,
+        65
       ]
     },
     "158": {
@@ -336,6 +366,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
+        15,
         15,
         15
       ]
@@ -356,7 +387,8 @@
       "park_emoji": "🌍",
       "wait_times": [
         10,
-        5
+        5,
+        20
       ]
     },
     "153": {
@@ -365,6 +397,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
+        5,
         5,
         5
       ]
@@ -376,6 +409,7 @@
       "park_emoji": "🌍",
       "wait_times": [
         15,
+        15,
         15
       ]
     },
@@ -385,6 +419,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
+        15,
         15,
         15
       ]
@@ -396,7 +431,8 @@
       "park_emoji": "🌍",
       "wait_times": [
         50,
-        35
+        35,
+        50
       ]
     },
     "8956": {
@@ -406,7 +442,8 @@
       "park_emoji": "🌍",
       "wait_times": [
         35,
-        35
+        35,
+        55
       ]
     },
     "110": {
@@ -415,6 +452,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
+        5,
         5,
         5
       ]
@@ -426,6 +464,7 @@
       "park_emoji": "🦁",
       "wait_times": [
         10,
+        10,
         10
       ]
     },
@@ -436,7 +475,8 @@
       "park_emoji": "🦁",
       "wait_times": [
         40,
-        25
+        25,
+        20
       ]
     },
     "4438": {
@@ -446,7 +486,8 @@
       "park_emoji": "🦁",
       "wait_times": [
         40,
-        5
+        5,
+        15
       ]
     },
     "147": {
@@ -455,7 +496,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        20
+        20,
+        15
       ]
     },
     "144": {
@@ -464,7 +506,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        10
+        10,
+        15
       ]
     },
     "145": {
@@ -473,7 +516,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        25
+        25,
+        20
       ]
     },
     "1181": {
@@ -482,6 +526,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
+        15,
         15
       ]
     },
@@ -491,7 +536,8 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
-        30
+        30,
+        15
       ]
     },
     "1189": {
@@ -500,6 +546,7 @@
       "park_name": "Magic Kingdom",
       "park_emoji": "🏰",
       "wait_times": [
+        15,
         15
       ]
     },
@@ -509,6 +556,7 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
+        5,
         5
       ]
     },
@@ -518,7 +566,8 @@
       "park_name": "EPCOT",
       "park_emoji": "🌍",
       "wait_times": [
-        40
+        40,
+        25
       ]
     },
     "6704": {
@@ -527,7 +576,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        20
+        20,
+        25
       ]
     },
     "6703": {
@@ -536,7 +586,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        5
+        5,
+        10
       ]
     },
     "120": {
@@ -545,6 +596,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
+        5,
         5
       ]
     },
@@ -554,6 +606,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
+        10,
         10
       ]
     },
@@ -563,7 +616,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        45
+        45,
+        40
       ]
     },
     "12425": {
@@ -572,6 +626,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
+        15,
         15
       ]
     },
@@ -581,7 +636,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        35
+        35,
+        30
       ]
     },
     "6368": {
@@ -590,7 +646,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        15
+        15,
+        10
       ]
     },
     "16342": {
@@ -599,7 +656,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        35
+        35,
+        40
       ]
     },
     "123": {
@@ -608,6 +666,7 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
+        15,
         15
       ]
     },
@@ -617,7 +676,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        30
+        30,
+        25
       ]
     },
     "5476": {
@@ -626,7 +686,8 @@
       "park_name": "Hollywood Studios",
       "park_emoji": "🎬",
       "wait_times": [
-        65
+        65,
+        45
       ]
     },
     "651": {
@@ -635,6 +696,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
+        5,
         5
       ]
     },
@@ -644,7 +706,8 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        25
+        25,
+        5
       ]
     },
     "655": {
@@ -653,6 +716,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
+        5,
         5
       ]
     },
@@ -662,6 +726,7 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
+        5,
         5
       ]
     },
@@ -680,7 +745,8 @@
       "park_name": "Animal Kingdom",
       "park_emoji": "🦁",
       "wait_times": [
-        15
+        15,
+        5
       ]
     }
   }
